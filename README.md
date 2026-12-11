@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Nhóm Chưa Có Tên (repo này là bài nộp của Nguyễn Huy Tấn, 2A202603925) |
+| Dự án và việc AI hỗ trợ | AI kiểm repo bài lab trước khi nộp: đối chiếu tên repo và các file với yêu cầu nộp bài, chỉ ra file thiếu hoặc sai tên; không sửa repo, không nộp thay |
+| Người dùng trực tiếp và người có quyền quyết định | Dùng: học viên nộp bài qua GitHub. TA trưởng duyệt kết luận ở Mức 0. Quyết định dùng chính thức: ban điều phối chương trình (giả định, chưa xác minh) |
+| Giai đoạn hiện tại | MVP: prototype A/B/C đã test với 3 học viên ([ngày 19](https://github.com/hhuydaugg/K5-Track1-Day19-NhomChuaCoTen)); chưa có AI chạy thật, chưa có bộ đề |
+| Vấn đề cần xử lý tiếp | Ở test ngày 19, file sai tên cài sẵn lọt qua 2 trên 3 tester; cần TA định nghĩa "đúng format" và duyệt kết luận trước khi chạy lớp thử |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

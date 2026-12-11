@@ -4,4 +4,6 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Nguyễn Hoàng Huy | 2 | 3 | 4 | 2 | Lấy từ bản cá nhân của Huy |
+| Nguyễn Huy Tấn | 1 | 3 | 4 | 2 | AI 1: kết quả trong prototype là dữ liệu dựng sẵn, chưa đo được AI thật. Tiến độ 3: nộp đúng hạn ngày 17, 19, chưa có bản chạy thật. Tinh thần 4: ngày 3/12 cả 3 commit phần mình. Tốc độ 2: Next Change chốt 3/12 chưa làm |
+| Vũ Gia Linh | — | — | — | — | Chưa chấm |
